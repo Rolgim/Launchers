@@ -1,0 +1,254 @@
+{
+ "https://ariane6.cnes.fr/en/technical-features": {
+  "checked": "2026-12-02",
+  "code": 502
+ },
+ "https://centrespatialguyanais.cnes.fr/en/ariane-5": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://centrespatialguyanais.cnes.fr/en/vega-c": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://creativecommons.org/licenses/by/4.0/": {
+  "checked": "2026-12-02",
+  "code": 200,
+  "hash": "ee6bc188a72970305c738f754d7905f713aaf785bd8e93418a6fee53e5c17a4c",
+  "hash_since": "2026-12-02"
+ },
+ "https://en.wikipedia.org/wiki/Atlas_V": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://en.wikipedia.org/wiki/Delta_II": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://en.wikipedia.org/wiki/Falcon_9": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://en.wikipedia.org/wiki/Falcon_Heavy": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://en.wikipedia.org/wiki/H-IIA": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://en.wikipedia.org/wiki/Long_March_5": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://en.wikipedia.org/wiki/Polar_Satellite_Launch_Vehicle": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://en.wikipedia.org/wiki/Proton-M": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://en.wikipedia.org/wiki/Saturn_V": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://en.wikipedia.org/wiki/Soyuz-2": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://en.wikipedia.org/wiki/SpaceX_Starship": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://en.wikipedia.org/wiki/Space_Launch_System": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://en.wikipedia.org/wiki/Space_Shuttle": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://en.wikipedia.org/wiki/Titan_IV": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://en.wikipedia.org/wiki/Vega_": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://esa.int/Enabling_Support/Space_Transportation/Launch_vehicles/Ariane_5_ECA": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://fonts.google.com/": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://github.com/Rolgim/Launchers": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://github.com/Rolgim/Launchers/blob/main/CREDITS.md": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://github.com/Rolgim/Launchers/blob/main/LICENSE": {
+  "checked": "2026-12-02",
+  "code": 200,
+  "hash": "ec9e980facaf6b896d7c5eb0d6ed73e1b667a9eafc64a7eaf133a6b07437d6e4",
+  "hash_since": "2026-12-02"
+ },
+ "https://github.com/Rolgim/rolgim.github.io": {
+  "checked": "2026-12-02",
+  "code": 200,
+  "hash": "0384535b83c8a50a6e638109db9bb6d49f40823e81e3fd1031b396bd69b247f0",
+  "hash_since": "2026-12-02"
+ },
+ "https://github.com/dequelabs/axe-core/blob/develop/LICENSE": {
+  "checked": "2026-12-02",
+  "code": 200,
+  "hash": "da11c1001c63b3647bbd91981193add0b6a0a8af5d7816ef3451574df2568c1a",
+  "hash_since": "2026-12-02"
+ },
+ "https://github.com/donmccurdy/glTF-Transform/blob/main/LICENSE.md": {
+  "checked": "2026-12-02",
+  "code": 200,
+  "hash": "189f6b1c97b9a8874bec0f99f4863510f27bbeb00000ba80fe83877e710df1b5",
+  "hash_since": "2026-12-02"
+ },
+ "https://github.com/lovell/sharp/blob/main/LICENSE": {
+  "checked": "2026-12-02",
+  "code": 200,
+  "hash": "04c0f12181b4cef3ac82be8fbd2763ff0bbab55afc6e182d078bfea06672740b",
+  "hash_since": "2026-12-02"
+ },
+ "https://github.com/microsoft/playwright/blob/main/LICENSE": {
+  "checked": "2026-12-02",
+  "code": 200,
+  "hash": "2d80879dc1ef219836c927788c1e0e6b4c523ee33b88513fc19618ed2a9fb542",
+  "hash_since": "2026-12-02"
+ },
+ "https://github.com/mrdoob/three.js/blob/r128/LICENSE": {
+  "checked": "2026-12-02",
+  "code": 200,
+  "hash": "3cd170621f542478151ffe2368b5b68e3e287a63314877c46c8224a3ab370c2c",
+  "hash_since": "2026-12-02"
+ },
+ "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Models/Space%20Shuttle%20": {
+  "checked": "2026-12-02",
+  "code": 404
+ },
+ "https://github.com/nasa/NASA-3D-Resources/tree/master/3D%20Models/Space%20Shuttle%20(A)": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://github.com/zeux/meshoptimizer/blob/master/LICENSE.md": {
+  "checked": "2026-12-02",
+  "code": 200,
+  "hash": "2e36c00f7b221424499b7b863ce360c357382e65d8300c4e7b902b3781917a28",
+  "hash_since": "2026-12-02"
+ },
+ "https://openfontlicense.org/": {
+  "checked": "2026-12-02",
+  "code": 200,
+  "hash": "66533e14831ad170cfff0c826b06f6ce967690f5963e1a048a24bd352a796469",
+  "hash_since": "2026-12-02"
+ },
+ "https://rolgim.github.io/": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://rolgim.github.io/#": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://sketchfab.com/3d-models/ariane-5-model-88a1de562245402da653bc1ae92b1b91": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://sketchfab.com/3d-models/atlas-v-cbf8f28c35134aff9839275374521dba": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://sketchfab.com/3d-models/esa-ariane-6-64-98a68de96a61406cb68b8f8ac89eb5ef": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://sketchfab.com/3d-models/h-iia-rocket-99a86c831c2a4b24bdd42365e382427e": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://sketchfab.com/3d-models/long-march-5-rocket-4da241732264439c9112e66ebc3e16e8": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://sketchfab.com/3d-models/nasa-sls-block-1-crew-v4-2d521014700b44dbbc7662f648974e98": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://sketchfab.com/3d-models/proton-m-heavy-launch-vehicle-d070389b42be4f2b8aa67104e15885ca": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://sketchfab.com/3d-models/pslv-c40-c7066310704040a9bf0c86d7d21ab94f": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://sketchfab.com/3d-models/saturn-v-rocket-nasa-9b61dbd396334aca8faac51f9ef63f2e": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://sketchfab.com/3d-models/soyuz-fg-1320bf0fd1b242cd8cfda77d381a147f": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://sketchfab.com/3d-models/spacex-falcon-9-v4-33e974795a21416eaac38d536ae1ceb9": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://sketchfab.com/3d-models/spacex-falcon-heavy-v4-a91bccdf8e624997892bab2f0fbec28f": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://sketchfab.com/3d-models/spacex-starship-block-3-6f6c6f88a3eb4b4d822fdca66733fbb2": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://sketchfab.com/3d-models/titan-iv-0560341d278d4308b7a330ca4e75f1ae": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://sketchfab.com/3d-models/vega-c-8b74cf8d08bc419e966d7ede30c27bf6": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://spaceflight101.com/spacerockets/?p=1667": {
+  "checked": "2026-12-02",
+  "code": 404
+ },
+ "https://www.esa.int/Enabling_Support/Space_Transportation/Launch_vehicles/Ariane_6_overview": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://www.esa.int/Enabling_Support/Space_Transportation/Launch_vehicles/Vega-C": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://www.esa.int/Newsroom/Press_Releases/Europe_s_new_Ariane_6_rocket_powers_into_space": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://www.nasa.gov/humans-in-space/space-launch-system/": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://www.nasa.gov/reference/sls-space-launch-system-block-1b/": {
+  "checked": "2026-12-02",
+  "code": 200
+ },
+ "https://www.wevolver.com/specs/falcon-9-v12-or-full-thrust-block-5": {
+  "checked": "2026-12-02",
+  "code": 200
+ }
+}
