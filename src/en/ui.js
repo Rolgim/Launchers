@@ -1,6 +1,6 @@
 /* Textes d'interface en anglais : EN_UI['texte français'] = 'English text' (appliqué par socle/page/i18n.js, OBS_T). */
 var EN_UI = {
-  "Lanceurs":"Launchers", "Lanceur":"Launcher", "Comparer":"Compare", "Flotte":"Fleet", "Vues d'ensemble":"Overviews",
+  "Lanceurs":"Launchers", "lanceurs":"launchers", "Lanceur":"Launcher", "Comparer":"Compare", "Flotte":"Fleet", "Vues d'ensemble":"Overviews",
   "Page d'accueil des sites":"Home page of the sites", "Passer au thème clair":"Switch to light theme", "Passer au thème sombre":"Switch to dark theme",
   "Fiche":"Facts", "Étages":"Stages", "Contenu du panneau":"Panel content", "Affichage":"Display",
   "Éclater":"Explode", "Écarter les étages":"Move the stages apart", "Recadrer":"Reframe", "Pause":"Pause",

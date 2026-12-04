@@ -91,7 +91,10 @@ function comparer(){
 /* ---------- Flotte ---------- */
 function flotte(){
   var L = MISSIONS, GR = byGroup();
-  var y0 = Math.floor(Math.min.apply(null, L.map(function(m){ return +m.first.slice(0, 4); })) / 10) * 10, y1 = new Date().getUTCFullYear() + 1, W = 900, left = 150, right = 20, rowH = 34, gH = 30, top = 26;
+  /* la frise prend toute la largeur de la page (une unité SVG = un pixel) */
+  var pg = document.getElementById('page'), cs = pg && getComputedStyle(pg), W = 900;
+  if (pg && pg.clientWidth) W = Math.max(600, Math.round(pg.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight)));
+  var y0 = Math.floor(Math.min.apply(null, L.map(function(m){ return +m.first.slice(0, 4); })) / 10) * 10, y1 = new Date().getUTCFullYear() + 1, left = 150, right = 20, rowH = 34, gH = 30, top = 26;
   var X = function(d){ var t = typeof d === 'string' ? (+d.slice(0, 4) + ((+d.slice(5, 7) || 1) - 1) / 12) : d; return left + (t - y0) / (y1 - y0) * (W - left - right); };
   var H = top + L.length * rowH + GR.length * gH + 4, g = '';
   for (var y = y0; y <= y1; y += (y1 - y0 > 40 ? 10 : 5)){ g += '<line class="fl-grid" x1="' + X(y).toFixed(1) + '" x2="' + X(y).toFixed(1) + '" y1="' + (top - 6) + '" y2="' + (H - 6) + '"/><text class="fl-year" x="' + X(y).toFixed(1) + '" y="' + (top - 10) + '" text-anchor="middle">' + y + '</text>'; }
@@ -108,15 +111,18 @@ function flotte(){
   });
   var rows = GR.map(function(G){ return grpRow(G[0], 5) + G[1].map(function(m){ var st = m.last ? T('Retiré') : m.status === 'dev' ? T('En développement') : T('En service');
     return '<tr><th scope="row"><a href="#' + m.id + '">' + esc(m.name) + '</a></th><td>' + esc(m.agency) + '</td><td>' + esc(m.first) + src(m, m.firstRef) + '</td><td>' + (m.last ? esc(m.last) + src(m, m.lastRef) : '—') + '</td><td>' + st + '</td></tr>'; }).join(''); }).join('');
-  return '<div class="sk wide"><h2>' + T('Flotte') + '</h2><p class="lead">' + T('Premier vol et période de service de chaque lanceur, par pays ou région.') + '</p>' +
-    '<figure class="fl-fig"><svg viewBox="0 0 ' + W + ' ' + H + '" role="group" aria-label="' + T('Frise des lanceurs, du premier vol à aujourd\'hui ou au dernier vol') + '">' + g + '</svg></figure>' +
+  return '<div class="sk full"><h2>' + T('Flotte') + '</h2><p class="lead">' + T('Premier vol et période de service de chaque lanceur, par pays ou région.') + '</p>' +
+    '<figure class="fl-fig"><svg viewBox="0 0 ' + W + ' ' + H + '" style="max-width:' + W + 'px" role="group" aria-label="' + T('Frise des lanceurs, du premier vol à aujourd\'hui ou au dernier vol') + '">' + g + '</svg></figure>' +
     '<p class="note">' + T('Barre foncée : en service ; barre hachurée : en développement ; barre claire : retiré. Point orange : premier vol.') + '</p>' +
     '<table class="sk-table cmp-tab"><thead><tr><th scope="col">' + T('Lanceur') + '</th><th scope="col">' + T('Opérateur') + '</th><th scope="col">' + T('Premier vol') + '</th><th scope="col">' + T('Dernier vol') + '</th><th scope="col">' + T('État') + '</th></tr></thead><tbody>' + rows + '</tbody></table></div>';
 }
 
 var PAGES = { comparer:comparer, flotte:flotte };
+/* la frise se recalcule à la taille de la fenêtre */
+var rz = 0;
+window.addEventListener('resize', function(){ clearTimeout(rz); rz = setTimeout(function(){ var f = document.querySelector('#page .fl-fig'); if (f && window.__ln) window.__ln.route(); }, 200); });
 return {
-  groupName:groupName,
+  groupName:groupName, byGroup:byGroup,
   page:function(r){ return PAGES[r] ? PAGES[r]() : null; },
   mount:function(){}
 };
