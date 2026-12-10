@@ -28,5 +28,19 @@
     "socle:viewer.js",
     "views.js",
     "app.js"
-  ]
+  ],
+  "timeline": {
+    "kind": [
+      "lanceurs",
+      "launchers"
+    ],
+    "js": [
+      "socle:lang.js",
+      "@registry",
+      "en/launchers.js",
+      "en/ui.js",
+      "socle:i18n.js",
+      "timeline.js"
+    ]
+  }
 }
