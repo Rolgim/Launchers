@@ -1,0 +1,737 @@
+{
+ "version": 1,
+ "site": "Launchers",
+ "title": {
+  "fr": "Lanceurs",
+  "en": "Launchers"
+ },
+ "kind": {
+  "fr": "lanceurs",
+  "en": "launchers"
+ },
+ "url": "https://rolgim.github.io/Launchers/",
+ "mark": "#C2410C",
+ "targets": {
+  "sun": {
+   "fr": "Soleil",
+   "en": "Sun"
+  },
+  "mercury": {
+   "fr": "Mercure",
+   "en": "Mercury"
+  },
+  "venus": {
+   "fr": "Vénus",
+   "en": "Venus"
+  },
+  "earth": {
+   "fr": "Terre",
+   "en": "Earth"
+  },
+  "moon": {
+   "fr": "Lune",
+   "en": "Moon"
+  },
+  "mars": {
+   "fr": "Mars",
+   "en": "Mars"
+  },
+  "jupiter": {
+   "fr": "Jupiter",
+   "en": "Jupiter"
+  },
+  "saturn": {
+   "fr": "Saturne",
+   "en": "Saturn"
+  },
+  "titan": {
+   "fr": "Titan",
+   "en": "Titan"
+  },
+  "universe": {
+   "fr": "Univers (astronomie)",
+   "en": "Universe (astronomy)"
+  },
+  "orbit": {
+   "fr": "Orbite terrestre (vols habités)",
+   "en": "Earth orbit (crewed flights)"
+  },
+  "space": {
+   "fr": "Accès à l'espace (lanceurs)",
+   "en": "Access to space (launchers)"
+  }
+ },
+ "agencies": {
+  "ASI": "ASI",
+  "Arianespace": "Arianespace",
+  "Boeing": "Boeing",
+  "ESA": "ESA",
+  "ISRO": "ISRO",
+  "JAXA": "JAXA",
+  "NASA": "NASA",
+  "SpaceX": "SpaceX",
+  "ULA": "ULA",
+  "china": {
+   "fr": "Chine (CNSA, CMSA, CASC)",
+   "en": "China (CNSA, CMSA, CASC)"
+  },
+  "russia": {
+   "fr": "URSS et Russie (Roscosmos)",
+   "en": "USSR and Russia (Roscosmos)"
+  },
+  "usaf": {
+   "fr": "US Air Force",
+   "en": "US Air Force"
+  }
+ },
+ "items": [
+  {
+   "id": "saturnv",
+   "route": "saturnv",
+   "name": "Saturn V",
+   "short": "Saturn V",
+   "start": "1967-11-09",
+   "end": "1973-05-14",
+   "status": "ended",
+   "targets": [
+    "space"
+   ],
+   "agencies": [
+    "NASA",
+    "Boeing"
+   ],
+   "agency": {
+    "fr": "NASA ; étages construits par Boeing, North American et Douglas",
+    "en": "NASA; stages built by Boeing, North American and Douglas"
+   },
+   "src": {
+    "fr": {
+     "t": "Saturn V (article encyclopédique, figures de l'infobox)",
+     "p": "Wikipédia (en)",
+     "u": "https://en.wikipedia.org/wiki/Saturn_V"
+    },
+    "en": {
+     "t": "Saturn V (encyclopedia article, infobox figures)",
+     "p": "Wikipédia (en)",
+     "u": "https://en.wikipedia.org/wiki/Saturn_V"
+    }
+   },
+   "endSrc": {
+    "fr": {
+     "t": "Saturn V (article encyclopédique, figures de l'infobox)",
+     "p": "Wikipédia (en)",
+     "u": "https://en.wikipedia.org/wiki/Saturn_V"
+    },
+    "en": {
+     "t": "Saturn V (encyclopedia article, infobox figures)",
+     "p": "Wikipédia (en)",
+     "u": "https://en.wikipedia.org/wiki/Saturn_V"
+    }
+   },
+   "events": []
+  },
+  {
+   "id": "shuttle",
+   "route": "shuttle",
+   "name": {
+    "fr": "Navette spatiale américaine",
+    "en": "Space Shuttle"
+   },
+   "short": {
+    "fr": "Navette",
+    "en": "Shuttle"
+   },
+   "start": "1981-04-12",
+   "end": "2011-07-21",
+   "status": "ended",
+   "targets": [
+    "space"
+   ],
+   "agencies": [
+    "NASA"
+   ],
+   "agency": {
+    "fr": "NASA ; orbiteur construit par Rockwell, réservoir par Martin Marietta, propulseurs par Thiokol",
+    "en": "NASA; orbiter built by Rockwell, tank by Martin Marietta, boosters by Thiokol"
+   },
+   "src": {
+    "fr": {
+     "t": "Space Shuttle (article encyclopédique, figures de l'infobox)",
+     "p": "Wikipédia (en)",
+     "u": "https://en.wikipedia.org/wiki/Space_Shuttle"
+    },
+    "en": {
+     "t": "Space Shuttle (encyclopedia article, infobox figures)",
+     "p": "Wikipédia (en)",
+     "u": "https://en.wikipedia.org/wiki/Space_Shuttle"
+    }
+   },
+   "endSrc": {
+    "fr": {
+     "t": "Space Shuttle (article encyclopédique, figures de l'infobox)",
+     "p": "Wikipédia (en)",
+     "u": "https://en.wikipedia.org/wiki/Space_Shuttle"
+    },
+    "en": {
+     "t": "Space Shuttle (encyclopedia article, infobox figures)",
+     "p": "Wikipédia (en)",
+     "u": "https://en.wikipedia.org/wiki/Space_Shuttle"
+    }
+   },
+   "events": []
+  },
+  {
+   "id": "delta2",
+   "route": "delta2",
+   "name": "Delta II",
+   "short": "Delta II",
+   "start": "1989-02-14",
+   "end": "2018-09-15",
+   "status": "ended",
+   "targets": [
+    "space"
+   ],
+   "agencies": [
+    "Boeing",
+    "ULA"
+   ],
+   "agency": {
+    "fr": "McDonnell Douglas, puis Boeing, puis United Launch Alliance",
+    "en": "McDonnell Douglas, then Boeing, then United Launch Alliance"
+   },
+   "src": {
+    "fr": {
+     "t": "Delta II (article encyclopédique, figures de l'infobox)",
+     "p": "Wikipédia (en)",
+     "u": "https://en.wikipedia.org/wiki/Delta_II"
+    },
+    "en": {
+     "t": "Delta II (encyclopedia article, infobox figures)",
+     "p": "Wikipédia (en)",
+     "u": "https://en.wikipedia.org/wiki/Delta_II"
+    }
+   },
+   "endSrc": {
+    "fr": {
+     "t": "Delta II (article encyclopédique, figures de l'infobox)",
+     "p": "Wikipédia (en)",
+     "u": "https://en.wikipedia.org/wiki/Delta_II"
+    },
+    "en": {
+     "t": "Delta II (encyclopedia article, infobox figures)",
+     "p": "Wikipédia (en)",
+     "u": "https://en.wikipedia.org/wiki/Delta_II"
+    }
+   },
+   "events": []
+  },
+  {
+   "id": "titan4",
+   "route": "titan4",
+   "name": "Titan IV",
+   "short": "Titan IV",
+   "start": "1989-06-14",
+   "end": "2005-10-19",
+   "status": "ended",
+   "targets": [
+    "space"
+   ],
+   "agencies": [
+    "usaf"
+   ],
+   "agency": {
+    "fr": "US Air Force ; construit par Martin Marietta, puis Lockheed Martin",
+    "en": "US Air Force; built by Martin Marietta, then Lockheed Martin"
+   },
+   "src": {
+    "fr": {
+     "t": "Titan IV (article encyclopédique, figures de l'infobox)",
+     "p": "Wikipédia (en)",
+     "u": "https://en.wikipedia.org/wiki/Titan_IV"
+    },
+    "en": {
+     "t": "Titan IV (encyclopedia article, infobox figures)",
+     "p": "Wikipédia (en)",
+     "u": "https://en.wikipedia.org/wiki/Titan_IV"
+    }
+   },
+   "endSrc": {
+    "fr": {
+     "t": "Titan IV (article encyclopédique, figures de l'infobox)",
+     "p": "Wikipédia (en)",
+     "u": "https://en.wikipedia.org/wiki/Titan_IV"
+    },
+    "en": {
+     "t": "Titan IV (encyclopedia article, infobox figures)",
+     "p": "Wikipédia (en)",
+     "u": "https://en.wikipedia.org/wiki/Titan_IV"
+    }
+   },
+   "events": []
+  },
+  {
+   "id": "pslv",
+   "route": "pslv",
+   "name": "PSLV",
+   "short": "PSLV",
+   "start": "1993-09-20",
+   "end": null,
+   "status": "active",
+   "targets": [
+    "space"
+   ],
+   "agencies": [
+    "ISRO"
+   ],
+   "agency": {
+    "fr": "ISRO (Organisation indienne de recherche spatiale)",
+    "en": "ISRO (Indian Space Research Organisation)"
+   },
+   "src": {
+    "fr": {
+     "t": "Polar Satellite Launch Vehicle (article encyclopédique, figures de l'infobox)",
+     "p": "Wikipédia (en)",
+     "u": "https://en.wikipedia.org/wiki/Polar_Satellite_Launch_Vehicle"
+    },
+    "en": {
+     "t": "Polar Satellite Launch Vehicle (encyclopedia article, infobox figures)",
+     "p": "Wikipédia (en)",
+     "u": "https://en.wikipedia.org/wiki/Polar_Satellite_Launch_Vehicle"
+    }
+   },
+   "events": []
+  },
+  {
+   "id": "ariane5",
+   "route": "ariane5",
+   "name": "Ariane 5 ECA",
+   "short": "Ariane 5",
+   "start": "1996-06-04",
+   "end": "2023-07-05",
+   "status": "ended",
+   "targets": [
+    "space"
+   ],
+   "agencies": [
+    "ESA",
+    "Arianespace"
+   ],
+   "agency": {
+    "fr": "ESA, ArianeGroup ; exploité par Arianespace",
+    "en": "ESA, ArianeGroup; operated by Arianespace"
+   },
+   "src": {
+    "t": "Ariane 5, the legend",
+    "p": "CNES, Centre spatial guyanais",
+    "u": "https://centrespatialguyanais.cnes.fr/en/ariane-5"
+   },
+   "endSrc": {
+    "t": "Ariane 5, the legend",
+    "p": "CNES, Centre spatial guyanais",
+    "u": "https://centrespatialguyanais.cnes.fr/en/ariane-5"
+   },
+   "events": []
+  },
+  {
+   "id": "protonm",
+   "route": "protonm",
+   "name": "Proton-M",
+   "short": "Proton-M",
+   "start": "2001-04-07",
+   "end": null,
+   "status": "active",
+   "targets": [
+    "space"
+   ],
+   "agencies": [
+    "russia"
+   ],
+   "agency": {
+    "fr": "Roscosmos ; construit par Khrounitchev",
+    "en": "Roscosmos; built by Khrunichev"
+   },
+   "src": {
+    "fr": {
+     "t": "Proton-M (article encyclopédique, figures de l'infobox)",
+     "p": "Wikipédia (en)",
+     "u": "https://en.wikipedia.org/wiki/Proton-M"
+    },
+    "en": {
+     "t": "Proton-M (encyclopedia article, infobox figures)",
+     "p": "Wikipédia (en)",
+     "u": "https://en.wikipedia.org/wiki/Proton-M"
+    }
+   },
+   "events": []
+  },
+  {
+   "id": "h2a",
+   "route": "h2a",
+   "name": "H-IIA",
+   "short": "H-IIA",
+   "start": "2001-08-29",
+   "end": "2025-06-28",
+   "status": "ended",
+   "targets": [
+    "space"
+   ],
+   "agencies": [
+    "JAXA"
+   ],
+   "agency": {
+    "fr": "JAXA et Mitsubishi Heavy Industries",
+    "en": "JAXA and Mitsubishi Heavy Industries"
+   },
+   "src": {
+    "fr": {
+     "t": "H-IIA (article encyclopédique, figures de l'infobox)",
+     "p": "Wikipédia (en)",
+     "u": "https://en.wikipedia.org/wiki/H-IIA"
+    },
+    "en": {
+     "t": "H-IIA (encyclopedia article, infobox figures)",
+     "p": "Wikipédia (en)",
+     "u": "https://en.wikipedia.org/wiki/H-IIA"
+    }
+   },
+   "endSrc": {
+    "fr": {
+     "t": "H-IIA (article encyclopédique, figures de l'infobox)",
+     "p": "Wikipédia (en)",
+     "u": "https://en.wikipedia.org/wiki/H-IIA"
+    },
+    "en": {
+     "t": "H-IIA (encyclopedia article, infobox figures)",
+     "p": "Wikipédia (en)",
+     "u": "https://en.wikipedia.org/wiki/H-IIA"
+    }
+   },
+   "events": []
+  },
+  {
+   "id": "atlas5",
+   "route": "atlas5",
+   "name": "Atlas V",
+   "short": "Atlas V",
+   "start": "2002-08-21",
+   "end": null,
+   "status": "active",
+   "targets": [
+    "space"
+   ],
+   "agencies": [
+    "ULA"
+   ],
+   "agency": {
+    "fr": "United Launch Alliance (développé par Lockheed Martin)",
+    "en": "United Launch Alliance (developed by Lockheed Martin)"
+   },
+   "src": {
+    "fr": {
+     "t": "Atlas V (article encyclopédique, figures de l'infobox et tableau des versions)",
+     "p": "Wikipédia (en)",
+     "u": "https://en.wikipedia.org/wiki/Atlas_V"
+    },
+    "en": {
+     "t": "Atlas V (encyclopedia article, infobox figures and table of versions)",
+     "p": "Wikipédia (en)",
+     "u": "https://en.wikipedia.org/wiki/Atlas_V"
+    }
+   },
+   "events": []
+  },
+  {
+   "id": "soyuz2",
+   "route": "soyuz2",
+   "name": {
+    "fr": "Soyouz-2",
+    "en": "Soyuz-2"
+   },
+   "short": {
+    "fr": "Soyouz",
+    "en": "Soyuz"
+   },
+   "start": "2004-11-08",
+   "end": null,
+   "status": "active",
+   "targets": [
+    "space"
+   ],
+   "agencies": [
+    "russia"
+   ],
+   "agency": {
+    "fr": "Roscosmos ; construit par RKTs Progress",
+    "en": "Roscosmos; built by RKTs Progress"
+   },
+   "src": {
+    "fr": {
+     "t": "Soyuz-2 (article encyclopédique, figures de l'infobox)",
+     "p": "Wikipédia (en)",
+     "u": "https://en.wikipedia.org/wiki/Soyuz-2"
+    },
+    "en": {
+     "t": "Soyuz-2 (encyclopedia article, infobox figures)",
+     "p": "Wikipédia (en)",
+     "u": "https://en.wikipedia.org/wiki/Soyuz-2"
+    }
+   },
+   "events": []
+  },
+  {
+   "id": "falcon9",
+   "route": "falcon9",
+   "name": "Falcon 9 Block 5",
+   "short": "Falcon 9",
+   "start": "2010-06-04",
+   "end": null,
+   "status": "active",
+   "targets": [
+    "space"
+   ],
+   "agencies": [
+    "SpaceX"
+   ],
+   "agency": "SpaceX",
+   "src": {
+    "fr": {
+     "t": "Falcon 9 (article encyclopédique, figures de l'infobox)",
+     "p": "Wikipédia (en)",
+     "u": "https://en.wikipedia.org/wiki/Falcon_9"
+    },
+    "en": {
+     "t": "Falcon 9 (encyclopedia article, infobox figures)",
+     "p": "Wikipédia (en)",
+     "u": "https://en.wikipedia.org/wiki/Falcon_9"
+    }
+   },
+   "events": []
+  },
+  {
+   "id": "vega",
+   "route": "vega",
+   "name": "Vega",
+   "short": "Vega",
+   "start": "2012-02-13",
+   "end": "2024-09-05",
+   "status": "ended",
+   "targets": [
+    "space"
+   ],
+   "agencies": [
+    "ESA",
+    "ASI",
+    "Arianespace"
+   ],
+   "agency": {
+    "fr": "Arianespace pour l'ESA et l'ASI ; construit par Avio",
+    "en": "Arianespace for ESA and ASI; built by Avio"
+   },
+   "src": {
+    "fr": {
+     "t": "Vega (rocket) (article encyclopédique, figures de l'infobox)",
+     "p": "Wikipédia (en)",
+     "u": "https://en.wikipedia.org/wiki/Vega_(rocket)"
+    },
+    "en": {
+     "t": "Vega (rocket) (encyclopedia article, infobox figures)",
+     "p": "Wikipédia (en)",
+     "u": "https://en.wikipedia.org/wiki/Vega_(rocket)"
+    }
+   },
+   "endSrc": {
+    "fr": {
+     "t": "Vega (rocket) (article encyclopédique, figures de l'infobox)",
+     "p": "Wikipédia (en)",
+     "u": "https://en.wikipedia.org/wiki/Vega_(rocket)"
+    },
+    "en": {
+     "t": "Vega (rocket) (encyclopedia article, infobox figures)",
+     "p": "Wikipédia (en)",
+     "u": "https://en.wikipedia.org/wiki/Vega_(rocket)"
+    }
+   },
+   "events": []
+  },
+  {
+   "id": "cz5",
+   "route": "cz5",
+   "name": {
+    "fr": "Longue Marche 5",
+    "en": "Long March 5"
+   },
+   "short": {
+    "fr": "Longue Marche 5",
+    "en": "Long March 5"
+   },
+   "start": "2016-11-03",
+   "end": null,
+   "status": "active",
+   "targets": [
+    "space"
+   ],
+   "agencies": [
+    "china"
+   ],
+   "agency": {
+    "fr": "CASC ; construit par la CALT",
+    "en": "CASC; built by CALT"
+   },
+   "src": {
+    "fr": {
+     "t": "Long March 5 (article encyclopédique, figures de l'infobox)",
+     "p": "Wikipédia (en)",
+     "u": "https://en.wikipedia.org/wiki/Long_March_5"
+    },
+    "en": {
+     "t": "Long March 5 (encyclopedia article, infobox figures)",
+     "p": "Wikipédia (en)",
+     "u": "https://en.wikipedia.org/wiki/Long_March_5"
+    }
+   },
+   "events": []
+  },
+  {
+   "id": "falconheavy",
+   "route": "falconheavy",
+   "name": "Falcon Heavy",
+   "short": "Falcon Heavy",
+   "start": "2018-02-06",
+   "end": null,
+   "status": "active",
+   "targets": [
+    "space"
+   ],
+   "agencies": [
+    "SpaceX"
+   ],
+   "agency": "SpaceX",
+   "src": {
+    "fr": {
+     "t": "Falcon Heavy (article encyclopédique ; capacités d'après SpaceX, « Capabilities & Services »)",
+     "p": "Wikipédia (en)",
+     "u": "https://en.wikipedia.org/wiki/Falcon_Heavy"
+    },
+    "en": {
+     "t": "Falcon Heavy (encyclopedia article; capabilities per SpaceX, “Capabilities & Services”)",
+     "p": "Wikipédia (en)",
+     "u": "https://en.wikipedia.org/wiki/Falcon_Heavy"
+    }
+   },
+   "events": []
+  },
+  {
+   "id": "vegac",
+   "route": "vegac",
+   "name": "Vega-C",
+   "short": "Vega-C",
+   "start": "2022-07-13",
+   "end": null,
+   "status": "active",
+   "targets": [
+    "space"
+   ],
+   "agencies": [
+    "ESA"
+   ],
+   "agency": {
+    "fr": "ESA, Avio ; exploité par Avio",
+    "en": "ESA, Avio; operated by Avio"
+   },
+   "src": {
+    "t": "Vega-C",
+    "p": "CNES, Centre spatial guyanais",
+    "u": "https://centrespatialguyanais.cnes.fr/en/vega-c"
+   },
+   "events": []
+  },
+  {
+   "id": "sls",
+   "route": "sls",
+   "name": "SLS Block 1",
+   "short": "SLS",
+   "start": "2022-11-16",
+   "end": null,
+   "status": "active",
+   "targets": [
+    "space"
+   ],
+   "agencies": [
+    "NASA",
+    "Boeing"
+   ],
+   "agency": {
+    "fr": "NASA ; Boeing (étage central), Northrop Grumman (propulseurs)",
+    "en": "NASA; Boeing (core stage), Northrop Grumman (boosters)"
+   },
+   "src": {
+    "t": "Space Launch System",
+    "p": "NASA",
+    "u": "https://www.nasa.gov/humans-in-space/space-launch-system/"
+   },
+   "events": []
+  },
+  {
+   "id": "starship",
+   "route": "starship",
+   "name": "Starship",
+   "short": "Starship",
+   "start": "2023-04-20",
+   "end": null,
+   "status": "dev",
+   "targets": [
+    "space"
+   ],
+   "agencies": [
+    "SpaceX"
+   ],
+   "agency": "SpaceX",
+   "src": {
+    "fr": {
+     "t": "SpaceX Starship (article encyclopédique, figures de l'infobox)",
+     "p": "Wikipédia (en)",
+     "u": "https://en.wikipedia.org/wiki/SpaceX_Starship"
+    },
+    "en": {
+     "t": "SpaceX Starship (encyclopedia article, infobox figures)",
+     "p": "Wikipédia (en)",
+     "u": "https://en.wikipedia.org/wiki/SpaceX_Starship"
+    }
+   },
+   "events": []
+  },
+  {
+   "id": "ariane6",
+   "route": "ariane6",
+   "name": "Ariane 64",
+   "short": "Ariane 6",
+   "start": "2024-07-09",
+   "end": null,
+   "status": "active",
+   "targets": [
+    "space"
+   ],
+   "agencies": [
+    "ESA",
+    "Arianespace"
+   ],
+   "agency": {
+    "fr": "ESA, ArianeGroup ; exploité par Arianespace",
+    "en": "ESA, ArianeGroup; operated by Arianespace"
+   },
+   "src": {
+    "fr": {
+     "t": "Europe's new Ariane 6 rocket powers into space (communiqué du premier vol)",
+     "p": "ESA",
+     "u": "https://www.esa.int/Newsroom/Press_Releases/Europe_s_new_Ariane_6_rocket_powers_into_space"
+    },
+    "en": {
+     "t": "Europe's new Ariane 6 rocket powers into space (first flight press release)",
+     "p": "ESA",
+     "u": "https://www.esa.int/Newsroom/Press_Releases/Europe_s_new_Ariane_6_rocket_powers_into_space"
+    }
+   },
+   "events": []
+  }
+ ]
+}
