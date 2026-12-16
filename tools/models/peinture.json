@@ -1,0 +1,7 @@
+{
+  "_": "Règles de paint_islands.mjs (16/12/2026), mêmes que sur Vols habités. Couleurs approchées, signalées dans CREDITS.md. Rejouer depuis socle/models : node ../../tools/models/paint_islands.mjs ../../models/<id>.glb ../../models/<id>.glb \"$(node -p \"JSON.stringify(require('../../tools/models/peinture.json').<id>)\")\" (sur la maquette non peinte).",
+  "shuttle": [
+    ["f:i.part===\"orbiter\" && f.low[2] && !f.high[2]", {"c":[28,28,30], "metal":0, "rough":0.8, "name":"tuiles noires (ventre)"}],
+    ["f:i.part===\"orbiter\" && f.c[1]>0.715", {"c":[28,28,30], "metal":0, "rough":0.8, "name":"tuiles noires (nez)"}]
+  ]
+}

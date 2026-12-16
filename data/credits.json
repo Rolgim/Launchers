@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-26",
+ "generated": "2026-12-16",
  "items": [
   {
    "kind": "maquette 3D",
@@ -128,7 +128,7 @@
    "license_url": null,
    "credit": "NASA, NASA 3D Resources (GitHub)",
    "fetched": "2026-11-26",
-   "transform": "téléchargée depuis le dépôt nasa/NASA-3D-Resources, redressée (tools/models/rot.mjs), nœuds regroupés par étage, transformations figées, couleurs de base assombries pour l'éclairage du site, textures réduites à 512 px (JPEG), géométrie quantifiée (tools/models/prep.mjs), couleurs retouchées pièce par pièce, approchées (tools/models/paint.mjs) ; Maquette sans couleurs de la NASA, redressée et regroupée en trois éléments pour ce site. Mise à l'échelle sur la longueur du réservoir externe (47 m) : les autres longueurs sont approchées.",
+   "transform": "téléchargée depuis le dépôt nasa/NASA-3D-Resources, redressée (tools/models/rot.mjs), nœuds regroupés par étage, transformations figées, couleurs de base assombries pour l'éclairage du site, textures réduites à 512 px (JPEG), géométrie quantifiée (tools/models/prep.mjs), couleurs retouchées pièce par pièce, approchées (tools/models/paint.mjs), ventre et nez de l'orbiteur en tuiles noires, approchés (tools/models/paint_islands.mjs, règles dans tools/models/peinture.json) ; Maquette sans couleurs de la NASA, redressée et regroupée en trois éléments pour ce site. Mise à l'échelle sur la longueur du réservoir externe (47 m) : les autres longueurs sont approchées.",
    "status": "ok"
   },
   {
