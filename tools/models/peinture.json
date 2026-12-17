@@ -1,0 +1,250 @@
+{
+ "_": "Règles de paint_islands.mjs (16/12/2026), mêmes que sur Vols habités ; Vega-C, Soyouz-2 et Saturn V ajoutés le même jour. Couleurs approchées, signalées dans CREDITS.md. Rejouer depuis socle/models : node ../../tools/models/paint_islands.mjs ../../models/<id>.glb ../../models/<id>.glb \"$(node -p \"JSON.stringify(require('../../tools/models/peinture.json').<id>)\")\" (sur la maquette non peinte).",
+ "shuttle": [
+  [
+   "f:i.part===\"orbiter\" && f.low[2] && !f.high[2]",
+   {
+    "c": [
+     28,
+     28,
+     30
+    ],
+    "metal": 0,
+    "rough": 0.8,
+    "name": "tuiles noires (ventre)"
+   }
+  ],
+  [
+   "f:i.part===\"orbiter\" && f.c[1]>0.715",
+   {
+    "c": [
+     28,
+     28,
+     30
+    ],
+    "metal": 0,
+    "rough": 0.8,
+    "name": "tuiles noires (nez)"
+   }
+  ]
+ ],
+ "vegac": [
+  [
+   "i.part===\"p120c\" && i.c[1]<0.08",
+   {
+    "c": [
+     70,
+     70,
+     74
+    ],
+    "metal": 0.3,
+    "rough": 0.6,
+    "name": "tuyère"
+   }
+  ],
+  [
+   "i.tris>1000 && Math.abs(i.c[1]-0.426)<0.012",
+   {
+    "c": [
+     30,
+     30,
+     32
+    ],
+    "metal": 0,
+    "rough": 0.7,
+    "name": "inter-étage 1-2 noir"
+   }
+  ],
+  [
+   "i.tris>1000 && Math.abs(i.c[1]-0.592)<0.012",
+   {
+    "c": [
+     30,
+     30,
+     32
+    ],
+    "metal": 0,
+    "rough": 0.7,
+    "name": "inter-étage 2-3 noir"
+   }
+  ],
+  [
+   "i.part===\"avum\"",
+   {
+    "c": [
+     175,
+     175,
+     180
+    ],
+    "metal": 0.5,
+    "rough": 0.4,
+    "name": "AVUM+ métallique"
+   }
+  ],
+  [
+   "1",
+   {
+    "c": [
+     236,
+     236,
+     232
+    ],
+    "metal": 0,
+    "rough": 0.6,
+    "name": "blanc"
+   }
+  ]
+ ],
+ "soyuz2": [
+  [
+   "i.c[1]<0.03",
+   {
+    "c": [
+     60,
+     60,
+     64
+    ],
+    "metal": 0.4,
+    "rough": 0.5,
+    "name": "tuyères"
+   }
+  ],
+  [
+   "i.part===\"fregat\"",
+   {
+    "c": [
+     225,
+     225,
+     220
+    ],
+    "metal": 0,
+    "rough": 0.6,
+    "name": "coiffe"
+   }
+  ],
+  [
+   "i.part===\"blocki\" && i.c[1]<0.57",
+   {
+    "c": [
+     70,
+     72,
+     70
+    ],
+    "metal": 0.3,
+    "rough": 0.6,
+    "name": "treillis inter-étage"
+   }
+  ],
+  [
+   "1",
+   {
+    "c": [
+     165,
+     166,
+     162
+    ],
+    "metal": 0,
+    "rough": 0.65,
+    "name": "gris"
+   }
+  ]
+ ],
+ "saturnv": {
+  "cuts": [
+   [
+    0,
+    0.5
+   ],
+   [
+    2,
+    0.5
+   ],
+   [
+    1,
+    0.05
+   ],
+   [
+    1,
+    0.11
+   ],
+   [
+    1,
+    0.175
+   ],
+   [
+    1,
+    0.23
+   ],
+   [
+    1,
+    0.355
+   ],
+   [
+    1,
+    0.375
+   ],
+   [
+    1,
+    0.66
+   ],
+   [
+    1,
+    0.69
+   ]
+  ],
+  "rules": [
+   [
+    "f:f.c[1]>0.05 && f.c[1]<0.11 && ((Math.atan2(f.c[2]-0.5, f.c[0]-0.5) + 4 * Math.PI) % (2 * Math.PI) < Math.PI / 2 || ((Math.atan2(f.c[2]-0.5, f.c[0]-0.5) + 4 * Math.PI) % (2 * Math.PI) >= Math.PI && (Math.atan2(f.c[2]-0.5, f.c[0]-0.5) + 4 * Math.PI) % (2 * Math.PI) < 1.5 * Math.PI))",
+    {
+     "c": [
+      30,
+      30,
+      32
+     ],
+     "metal": 0,
+     "rough": 0.7,
+     "name": "S-IC, damier noir du bas"
+    }
+   ],
+   [
+    "f:f.c[1]>0.175 && f.c[1]<0.23 && ((Math.atan2(f.c[2]-0.5, f.c[0]-0.5) + 4 * Math.PI) % (2 * Math.PI) < Math.PI / 2 || ((Math.atan2(f.c[2]-0.5, f.c[0]-0.5) + 4 * Math.PI) % (2 * Math.PI) >= Math.PI && (Math.atan2(f.c[2]-0.5, f.c[0]-0.5) + 4 * Math.PI) % (2 * Math.PI) < 1.5 * Math.PI))",
+    {
+     "c": [
+      30,
+      30,
+      32
+     ],
+     "metal": 0,
+     "rough": 0.7,
+     "name": "S-IC, damier noir de l'inter-réservoir"
+    }
+   ],
+   [
+    "f:f.c[1]>0.355 && f.c[1]<0.375",
+    {
+     "c": [
+      30,
+      30,
+      32
+     ],
+     "metal": 0,
+     "rough": 0.7,
+     "name": "S-IC, jupe avant noire"
+    }
+   ],
+   [
+    "f:f.c[1]>0.66 && f.c[1]<0.69 && ((Math.atan2(f.c[2]-0.5, f.c[0]-0.5) + 4 * Math.PI) % (2 * Math.PI) < Math.PI / 2 || ((Math.atan2(f.c[2]-0.5, f.c[0]-0.5) + 4 * Math.PI) % (2 * Math.PI) >= Math.PI && (Math.atan2(f.c[2]-0.5, f.c[0]-0.5) + 4 * Math.PI) % (2 * Math.PI) < 1.5 * Math.PI))",
+    {
+     "c": [
+      30,
+      30,
+      32
+     ],
+     "metal": 0,
+     "rough": 0.7,
+     "name": "S-IVB, damier noir arrière"
+    }
+   ]
+  ]
+ }
+}

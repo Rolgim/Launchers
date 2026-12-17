@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-26",
+ "generated": "2026-12-16",
  "items": [
   {
    "kind": "maquette 3D",
@@ -37,7 +37,7 @@
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
    "credit": "SethAlevy, Sketchfab",
    "fetched": "2026-11-26",
-   "transform": "téléchargée par l'API de Sketchfab (tools/probe/fetch_sketchfab.py), nœuds regroupés par étage, transformations figées, couleurs de base assombries pour l'éclairage du site, textures réduites à 512 px (JPEG), géométrie quantifiée (tools/models/prep.mjs), simplifiée (socle/models/slim.mjs, sans textures) ; Maquette « inspirée de Vega-C » selon son auteur (modèle de CAO personnel), pas une reproduction exacte. Regroupée par étage et allégée pour ce site. Mise à l'échelle : 34,8 m de haut.",
+   "transform": "téléchargée par l'API de Sketchfab (tools/probe/fetch_sketchfab.py), nœuds regroupés par étage, transformations figées, couleurs de base assombries pour l'éclairage du site, textures réduites à 512 px (JPEG), géométrie quantifiée (tools/models/prep.mjs), repeinte (inter-étage noir, tuyère sombre, AVUM+ métallique), couleurs approchées, choisies d'après les photos (tools/models/paint_islands.mjs, règles dans tools/models/peinture.json), simplifiée (socle/models/slim.mjs, sans textures) ; Maquette « inspirée de Vega-C » selon son auteur (modèle de CAO personnel), pas une reproduction exacte. Regroupée par étage et allégée pour ce site. Mise à l'échelle : 34,8 m de haut.",
    "status": "ok"
   },
   {
@@ -89,7 +89,7 @@
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
    "credit": "Paculino, Sketchfab",
    "fetched": "2026-11-26",
-   "transform": "téléchargée par l'API de Sketchfab (tools/probe/fetch_sketchfab.py), nœuds regroupés par étage, transformations figées, couleurs de base assombries pour l'éclairage du site, textures réduites à 512 px (JPEG), géométrie quantifiée (tools/models/prep.mjs) ; Maquette d'un Soyouz-FG, le prédécesseur de Soyouz-2 (même architecture, coiffe pour vaisseau habité), regroupée par étage. Taille d'origine de la maquette : 49,5 m avec sa coiffe.",
+   "transform": "téléchargée par l'API de Sketchfab (tools/probe/fetch_sketchfab.py), nœuds regroupés par étage, transformations figées, couleurs de base assombries pour l'éclairage du site, textures réduites à 512 px (JPEG), géométrie quantifiée (tools/models/prep.mjs), repeinte en gris (tuyères sombres, coiffe claire), couleurs approchées, choisies d'après les photos (tools/models/paint_islands.mjs, règles dans tools/models/peinture.json) ; Maquette d'un Soyouz-FG, le prédécesseur de Soyouz-2 (même architecture, coiffe pour vaisseau habité), regroupée par étage. Taille d'origine de la maquette : 49,5 m avec sa coiffe.",
    "status": "ok"
   },
   {
@@ -115,7 +115,7 @@
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
    "credit": "dannzjs, Sketchfab",
    "fetched": "2026-11-26",
-   "transform": "téléchargée par l'API de Sketchfab (tools/probe/fetch_sketchfab.py), nœuds regroupés par étage, transformations figées, couleurs de base assombries pour l'éclairage du site, textures réduites à 512 px (JPEG), géométrie quantifiée (tools/models/prep.mjs) ; Maquette redécoupée en étages pour ce site d'après la hauteur de chaque face et les longueurs publiées des étages (tools/models/cut.js) : les limites entre étages sont approchées. Mise à l'échelle : 111 m de haut avec le vaisseau Apollo.",
+   "transform": "téléchargée par l'API de Sketchfab (tools/probe/fetch_sketchfab.py), nœuds regroupés par étage, transformations figées, couleurs de base assombries pour l'éclairage du site, textures réduites à 512 px (JPEG), géométrie quantifiée (tools/models/prep.mjs), damiers noirs et jupe avant noire du S-IC, damier noir de l'arrière du S-IVB (livrée d'Apollo 11), couleurs approchées, choisies d'après les photos (tools/models/paint_islands.mjs, règles dans tools/models/peinture.json) ; Maquette redécoupée en étages pour ce site d'après la hauteur de chaque face et les longueurs publiées des étages (tools/models/cut.js) : les limites entre étages sont approchées. Mise à l'échelle : 111 m de haut avec le vaisseau Apollo.",
    "status": "ok"
   },
   {
@@ -128,7 +128,7 @@
    "license_url": null,
    "credit": "NASA, NASA 3D Resources (GitHub)",
    "fetched": "2026-11-26",
-   "transform": "téléchargée depuis le dépôt nasa/NASA-3D-Resources, redressée (tools/models/rot.mjs), nœuds regroupés par étage, transformations figées, couleurs de base assombries pour l'éclairage du site, textures réduites à 512 px (JPEG), géométrie quantifiée (tools/models/prep.mjs), couleurs retouchées pièce par pièce, approchées (tools/models/paint.mjs) ; Maquette sans couleurs de la NASA, redressée et regroupée en trois éléments pour ce site. Mise à l'échelle sur la longueur du réservoir externe (47 m) : les autres longueurs sont approchées.",
+   "transform": "téléchargée depuis le dépôt nasa/NASA-3D-Resources, redressée (tools/models/rot.mjs), nœuds regroupés par étage, transformations figées, couleurs de base assombries pour l'éclairage du site, textures réduites à 512 px (JPEG), géométrie quantifiée (tools/models/prep.mjs), couleurs retouchées pièce par pièce, approchées (tools/models/paint.mjs), ventre et nez de l'orbiteur en tuiles noires, couleurs approchées, choisies d'après les photos (tools/models/paint_islands.mjs, règles dans tools/models/peinture.json) ; Maquette sans couleurs de la NASA, redressée et regroupée en trois éléments pour ce site. Mise à l'échelle sur la longueur du réservoir externe (47 m) : les autres longueurs sont approchées.",
    "status": "ok"
   },
   {
