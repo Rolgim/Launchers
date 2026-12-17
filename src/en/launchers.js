@@ -37,7 +37,7 @@ var EN_MISSIONS = {
   },
   vegac:{
     agency:'ESA, Avio; operated by Avio',
-    model:{ license:'CC BY 4.0', note:'Model “inspired by Vega-C” according to its author (personal CAD model), not an exact replica. Grouped by stage and lightened for this site. Scaled to 34.8 m tall.' },
+    model:{ license:'CC BY 4.0', note:'Model “inspired by Vega-C” according to its author (personal CAD model), not an exact replica. Grouped by stage and lightened for this site. Scaled to 34.8 m tall. Approximate colours, added for this site.' },
     desc:'Small European launcher for Earth observation satellites and science missions in low orbit. Its first three stages are solid; the fourth, AVUM+, burns liquid propellants and can reignite. First flight on 13 July 2022, return to flight on 5 December 2024 after the late-2022 failure.',
     parts:{
       p120c:{ name:'P120C first stage', desc:'Solid motor, the same as Ariane 6\'s boosters.', facts:['Propellant: 143.6 t', 'Average thrust: 4,500 kN', 'Burn time: about two minutes'] },
@@ -103,7 +103,7 @@ var EN_MISSIONS = {
   },
   soyuz2:{
     name:'Soyuz-2', short:'Soyuz',
-    model:{ license:'CC BY 4.0', note:'Model of a Soyuz-FG, Soyuz-2\'s predecessor (same layout, fairing for a crewed spacecraft), grouped by stage. Original size of the model: 49.5 m with its fairing.' },
+    model:{ license:'CC BY 4.0', note:'Model of a Soyuz-FG, Soyuz-2\'s predecessor (same layout, fairing for a crewed spacecraft), grouped by stage. Original size of the model: 49.5 m with its fairing. Approximate colours, added for this site.' },
     agency:'Roscosmos; built by RKTs Progress',
     desc:'The latest version of the Soyuz family, heir to the R-7 rocket that launched Sputnik in 1957 and Gagarin in 1961. Four cone-shaped boosters surround the core stage; all ignite on the ground. It launches crews and cargo ships to the International Space Station, and satellites from Baikonur, Plesetsk and Vostochny.',
     refs:{ wp:'Soyuz-2 (encyclopedia article, infobox figures)' },
@@ -139,7 +139,7 @@ var EN_MISSIONS = {
   },
   saturnv:{
     name:'Saturn V', short:'Saturn V',
-    model:{ license:'CC BY 4.0', note:'Model re-cut into stages for this site from the height of each face and the published stage lengths (tools/models/cut.js): the boundaries between stages are approximate. Scaled to 111 m tall with the Apollo spacecraft.' },
+    model:{ license:'CC BY 4.0', note:'Model re-cut into stages for this site from the height of each face and the published stage lengths (tools/models/cut.js): the boundaries between stages are approximate. Scaled to 111 m tall with the Apollo spacecraft. Approximate colours, added for this site.' },
     agency:'NASA; stages built by Boeing, North American and Douglas',
     desc:'The rocket of the Apollo programme, the most powerful ever put into service until the 2020s. Nine flights, from Apollo 8 to Apollo 17, carried 24 astronauts to the Moon. Its last flight launched Skylab, the first American space station, fitted out inside a Saturn V third stage.',
     refs:{ wp:'Saturn V (encyclopedia article, infobox figures)' },
