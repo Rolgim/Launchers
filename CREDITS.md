@@ -1,7 +1,7 @@
 # Crédits et licences
 
-Registre de tout ce que le site affiche et qui ne vient pas de lui : maquettes 3D, image de la Terre, polices et bibliothèques.
-Il est **généré** par `tools/credits.js` à partir de `src/data-launchers.js` et de `data/tex-*.json` : ne pas le modifier à la main. La provenance et la licence de chaque maquette sont aussi écrites sous la vue 3D, sur le site.
+Registre de tout ce que le site affiche et qui ne vient pas de lui : maquettes 3D, polices et bibliothèques.
+Il est **généré** par `tools/credits.js` à partir de `src/data-launchers.js` : ne pas le modifier à la main. La provenance et la licence de chaque maquette sont aussi écrites sous la vue 3D, sur le site.
 
 Généré le 2026-12-20. Licences des maquettes relevées dans la réponse de l'API de Sketchfab au téléchargement (`tools/probe/fetch_sketchfab.py`), puis sur la page de chaque modèle. Le site est non commercial.
 
@@ -28,17 +28,11 @@ Les valeurs chiffrées des fiches ne sont pas des médias : chacune cite sa sour
 | `models/pslv.glb` | « PSLV C40 », Neel3Dartist (Sketchfab) | Neel3Dartist, Sketchfab | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | ok | [page](https://sketchfab.com/3d-models/pslv-c40-c7066310704040a9bf0c86d7d21ab94f) | téléchargée par l'API de Sketchfab (tools/probe/fetch_sketchfab.py), nœuds regroupés par étage, transformations figées, couleurs de base assombries pour l'éclairage du site, textures réduites à 512 px (JPEG), géométrie quantifiée (tools/models/prep.mjs) ; Maquette du vol PSLV-C40 (version XL), sans son socle, redécoupée en étages pour ce site d'après la position de chaque face (tools/models/cut.js) : les limites entre étages sont approchées. Mise à l'échelle : 44 m de haut. |
 | `models/starship.glb` | « SpaceX Starship Block 3 », Clarence365 (Sketchfab) | Clarence365, Sketchfab | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | ok | [page](https://sketchfab.com/3d-models/spacex-starship-block-3-6f6c6f88a3eb4b4d822fdca66733fbb2) | téléchargée par l'API de Sketchfab (tools/probe/fetch_sketchfab.py), nœuds regroupés par étage, transformations figées, couleurs de base assombries pour l'éclairage du site, textures réduites à 512 px (JPEG), géométrie quantifiée (tools/models/prep.mjs), couleurs retouchées pièce par pièce, approchées (tools/models/paint.mjs) ; Maquette de la version Block 3, regroupée en deux étages et allégée pour ce site. Mise à l'échelle : 124,4 m de haut (Block 3). |
 
-## Images (1)
-
-| Fichier | Titre | Crédit | Licence | Statut | Source | Transformations |
-|---|---|---|---|---|---|---|
-| `data/tex-earth.jpg` | Whole world - land and oceans 12000.jpg | NASA/Goddard Space Flight Center | [Domaine public (données et images de la NASA, non protégées par le droit d'auteur)](https://commons.wikimedia.org/wiki/File:Whole_world_-_land_and_oceans_12000.jpg) | ok | [page](https://upload.wikimedia.org/wikipedia/commons/8/8f/Whole_world_-_land_and_oceans_12000.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original) | copiée d'EarthObservers (data/tex-earth.jpg), 2048 × 1024 px ; globe sous le lanceur, au fond de la vue 3D |
-
 ## Schémas (2)
 
 | Fichier | Titre | Crédit | Licence | Statut | Source | Transformations |
 |---|---|---|---|---|---|---|
-| `socle/page/viewer.js` | Ciel étoilé du fond de la vue 3D | Rolgim | créé pour ce site | ok | — | étoiles décoratives placées au hasard (pas un catalogue d'étoiles) ; halo de l'atmosphère calculé |
+| `socle/page/viewer.js` | Pas de tir imaginaire et ciel de jour du fond de la vue 3D | Rolgim | créé pour ce site | ok | — | formes simples à la taille de chaque lanceur ; le pas de tir d'aucun lanceur réel |
 | `src/views.js (SVG)` | Silhouettes à l'échelle et frise des lanceurs | Lanceurs | créés pour ce site | ok | — | schémas dessinés à partir des dimensions citées dans chaque fiche |
 
 ## Polices (1)
