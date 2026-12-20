@@ -9,6 +9,7 @@ var EN_UI = {
   "Glisser pour tourner, molette pour zoomer, cliquer un étage pour l'identifier":"Drag to rotate, scroll to zoom, click a stage to identify it",
   "Chargement de la maquette…":"Loading the model…", "La maquette n'a pas pu être chargée.":"The model could not be loaded.",
   "La vue 3D demande WebGL, indisponible ici. La fiche reste lisible à droite.":"The 3D view needs WebGL, which is unavailable here. The facts remain readable on the right.",
+  "Fond : la Terre vue d'environ 120 km d'altitude, pendant l'ascension (image NASA, domaine public) ; étoiles décoratives, placées au hasard. Le lanceur n'est pas à l'échelle de la Terre.":"Background: the Earth seen from about 120 km up, during the ascent (NASA image, public domain); decorative stars, placed at random. The launcher is not to scale with the Earth.",
   "Maquette":"Model", "Licence":"Licence", "registre des crédits":"credits register",
   "Pas encore de maquette 3D libre de droits pour ce lanceur : il est figuré par un point. Sa silhouette est dans « Comparer ».":"No freely licensed 3D model for this launcher yet: it is shown as a dot. Its silhouette is under “Compare”.",
   "Valeurs vérifiées le":"Values checked on", "« ≈ » : valeur approchée.":"“≈”: approximate value.",

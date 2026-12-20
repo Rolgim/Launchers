@@ -21,6 +21,7 @@
   ],
   "js": [
     "socle:lang.js",
+    "@data",
     "@registry",
     "en/launchers.js",
     "en/ui.js",

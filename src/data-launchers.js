@@ -18,6 +18,8 @@
      sections                   fiche : [{ title, rows:[[libellé, valeur, clé de source]] }] ; « ≈ » pour l'approximatif
      desc, checked              description courte ; date de la dernière vérification des valeurs
 ================================================================= */
+/* fond de la vue 3D (socle/page/viewer.js) : ciel étoilé et Terre vue d'environ 120 km d'altitude, pendant l'ascension */
+var VIEWER_BACKDROP = 'ascent';
 var MISSIONS = [
   {
     id:'ariane5', name:'Ariane 5 ECA', short:'Ariane 5', year:'1996', group:'eu',
