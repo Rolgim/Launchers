@@ -2,6 +2,19 @@
  "_": "Règles de paint_islands.mjs (16/12/2026), mêmes que sur Vols habités ; Vega-C, Soyouz-2 et Saturn V ajoutés le même jour. Couleurs approchées, signalées dans CREDITS.md. Rejouer depuis socle/models : node ../../tools/models/paint_islands.mjs ../../models/<id>.glb ../../models/<id>.glb \"$(node -p \"JSON.stringify(require('../../tools/models/peinture.json').<id>)\")\" (sur la maquette non peinte).",
  "shuttle": [
   [
+   "i.part===\"orbiter\" && i.mat===\"blinn4SG_orbiter\" && ((i.c[1]>0.62 && i.c[1]<0.645 && i.c[2]>0.65 && i.d[0]<0.03) || (Math.abs(i.c[1]-0.59)<0.005 && i.c[2]>0.70 && i.d[0]<0.015)) && i.d[0]>0.0007",
+   {
+    "c": [
+     18,
+     20,
+     24
+    ],
+    "metal": 0.4,
+    "rough": 0.2,
+    "name": "fenêtres du poste de pilotage"
+   }
+  ],
+  [
    "f:i.part===\"orbiter\" && f.low[2] && !f.high[2]",
    {
     "c": [
