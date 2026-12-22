@@ -3,7 +3,7 @@
 Registre de tout ce que le site affiche et qui ne vient pas de lui : maquettes 3D, polices et bibliothèques.
 Il est **généré** par `tools/credits.js` à partir de `src/data-launchers.js` : ne pas le modifier à la main. La provenance et la licence de chaque maquette sont aussi écrites sous la vue 3D, sur le site.
 
-Généré le 2026-12-21. Licences des maquettes relevées dans la réponse de l'API de Sketchfab au téléchargement (`tools/probe/fetch_sketchfab.py`), puis sur la page de chaque modèle. Le site est non commercial.
+Généré le 2026-12-22. Licences des maquettes relevées dans la réponse de l'API de Sketchfab au téléchargement (`tools/probe/fetch_sketchfab.py`), puis sur la page de chaque modèle. Le site est non commercial.
 
 Les valeurs chiffrées des fiches ne sont pas des médias : chacune cite sa source dans la fiche (lien à côté de la valeur).
 

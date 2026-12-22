@@ -72,7 +72,7 @@ function modelNote(m){
     : '<p class="note">' + T('Pas encore de maquette 3D libre de droits pour ce lanceur : il est figuré par un point. Sa silhouette est dans « Comparer ».') + '</p>') + BG_NOTE();
 }
 /* fond de la vue 3D (VIEWER_BACKDROP, socle/page/viewer.js) */
-function BG_NOTE(){ return '<p class="note">' + T('Fond : pas de tir imaginaire (tour de service, table de lancement, paratonnerres), dessiné pour ce site à la taille du lanceur ; ce n\'est le pas de tir d\'aucun lanceur réel.') + '</p>'; }
+function BG_NOTE(){ return '<p class="note">' + T('Fond : pas de tir imaginaire (aire de béton, table de lancement), dessiné pour ce site à la taille du lanceur ; ce n\'est le pas de tir d\'aucun lanceur réel.') + '</p>'; }
 var MS = { tab:'fiche', part:null, explode:0, run:!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) };
 function launcherPage(m){
   if (MS.mid !== m.id){ MS.part = null; MS.mid = m.id; }   /* l'étage choisi ne passe pas d'un lanceur à l'autre */
